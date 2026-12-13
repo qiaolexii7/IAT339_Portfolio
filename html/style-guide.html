@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio Style Guide</title>
     <link href="../css/main.css" rel="stylesheet" />
   </head>
@@ -16,7 +17,7 @@
 
         <div class="main-nav-links">
           <a class="nav-link" href="#ethos">About</a>
-          <a class="nav-link" href="#project-preview">Design</a>
+          <a class="nav-link" href="#project-preview">Work</a>
           <a class="nav-link" href="#contact-example">Contact</a>
         </div>
       </nav>
@@ -53,7 +54,10 @@
             <p><code>.in-text-link</code></p>
 
             <p class="component-label">Sample Code</p>
-            <pre><code>&lt;a class="in-text-link" href="#ethos"&gt;my design approach&lt;/a&gt;</code></pre>
+            <pre><code>&lt;p&gt;
+  Learn more about
+  &lt;a class="in-text-link" href="#ethos"&gt;my design approach&lt;/a&gt;.
+&lt;/p&gt;</code></pre>
 
             <p class="component-label">Rendered Element</p>
             <p>
@@ -69,7 +73,11 @@
             <p><code>.nav-link</code></p>
 
             <p class="component-label">Sample Code</p>
-            <pre><code>&lt;a class="nav-link" href="#ethos"&gt;About&lt;/a&gt;</code></pre>
+            <pre><code>&lt;div class="navigation-example"&gt;
+  &lt;a class="nav-link" href="#ethos"&gt;About&lt;/a&gt;
+  &lt;a class="nav-link" href="#project-preview"&gt;Work&lt;/a&gt;
+  &lt;a class="nav-link" href="#contact-example"&gt;Contact&lt;/a&gt;
+&lt;/div&gt;</code></pre>
 
             <p class="component-label">Rendered Element</p>
             <div class="navigation-example">
@@ -80,31 +88,77 @@
           </div>
 
           <div class="component">
-            <h3>Primary Button</h3>
+            <h3>Hobby Buttons</h3>
 
-            <p class="component-label">CSS Selector</p>
-            <p><code>.primary-button</code></p>
+            <p class="component-label">CSS Selectors</p>
+            <p><code>.hobby</code>, <code>.polaroid</code></p>
 
             <p class="component-label">Sample Code</p>
-            <pre><code>&lt;a class="primary-button" href="#project-preview"&gt;View Work &amp;rarr;&lt;/a&gt;</code></pre>
+            <pre><code>&lt;p class="body-text"&gt;
+  Outside of design, I enjoy playing
+  &lt;button class="hobby" id="badminton"&gt;badminton&lt;/button&gt; and
+  &lt;button class="hobby" id="crafting"&gt;hand crafting&lt;/button&gt;.
+&lt;/p&gt;
+&lt;figure class="polaroid"&gt;
+  &lt;img class="about-photo" src="../img/lexi.jpg" alt="Lexi Qiao" /&gt;
+  &lt;figcaption class="photo-caption"&gt;&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
 
             <p class="component-label">Rendered Element</p>
-            <a class="primary-button" href="#project-preview">
-              View Work &rarr;
-            </a>
+            <p class="body-text">
+              Outside of design, I enjoy playing
+              <button class="hobby" id="badminton">badminton</button> and
+              <button class="hobby" id="crafting">hand crafting</button>.
+            </p>
+            <figure class="polaroid">
+              <img class="about-photo" src="../img/lexi.jpg" alt="Lexi Qiao" />
+              <figcaption class="photo-caption"></figcaption>
+            </figure>
           </div>
 
           <div class="component">
-            <h3>Secondary Button</h3>
+            <h3>Before and After</h3>
 
             <p class="component-label">CSS Selector</p>
-            <p><code>.secondary-button</code></p>
+            <p><code>.comparison-controls</code></p>
 
             <p class="component-label">Sample Code</p>
-            <pre><code>&lt;a class="secondary-button" href="#ethos"&gt;Learn More&lt;/a&gt;</code></pre>
+            <pre><code>&lt;div class="case-image-grid"&gt;
+  &lt;div class="comparison-controls hidden"&gt;
+    &lt;button id="show-before" aria-controls="qqtea-before"&gt;Before&lt;/button&gt;
+    &lt;button id="show-after" aria-controls="qqtea-after"&gt;After&lt;/button&gt;
+  &lt;/div&gt;
+  &lt;figure class="case-figure" id="qqtea-before"&gt;
+    &lt;img src="../img/qqtea-before.png" alt="Original Autumn Tasting Week banner" /&gt;
+  &lt;/figure&gt;
+  &lt;figure class="case-figure" id="qqtea-after"&gt;
+    &lt;img src="../img/qqtea-after.png" alt="Revised Autumn Specials with individual drink descriptions" /&gt;
+  &lt;/figure&gt;
+&lt;/div&gt;</code></pre>
 
             <p class="component-label">Rendered Element</p>
-            <a class="secondary-button" href="#ethos"> Learn More </a>
+            <div class="case-image-grid">
+              <div class="comparison-controls hidden">
+                <button id="show-before" aria-controls="qqtea-before">
+                  Before
+                </button>
+                <button id="show-after" aria-controls="qqtea-after">
+                  After
+                </button>
+              </div>
+              <figure class="case-figure" id="qqtea-before">
+                <img
+                  src="../img/qqtea-before.png"
+                  alt="Original Autumn Tasting Week banner"
+                />
+              </figure>
+              <figure class="case-figure" id="qqtea-after">
+                <img
+                  src="../img/qqtea-after.png"
+                  alt="Revised Autumn Specials with individual drink descriptions"
+                />
+              </figure>
+            </div>
           </div>
         </section>
 
@@ -119,15 +173,17 @@
             <p><code>h1</code>, <code>h2</code>, <code>h3</code></p>
 
             <p class="component-label">Sample Code</p>
-            <pre><code>&lt;h1&gt;Selected Work&lt;/h1&gt;
-&lt;h2&gt;Project Overview&lt;/h2&gt;
-&lt;h3&gt;Design Process&lt;/h3&gt;</code></pre>
+            <pre><code>&lt;div class="text-example"&gt;
+  &lt;h1&gt;Selected Work&lt;/h1&gt;
+  &lt;h2&gt;Project Overview&lt;/h2&gt;
+  &lt;h3&gt;Design Process&lt;/h3&gt;
+&lt;/div&gt;</code></pre>
 
             <p class="component-label">Rendered Elements</p>
             <div class="text-example">
-              <h1>Selected Work</h1>
-              <h2>Project Overview</h2>
-              <h3>Design Process</h3>
+              <p class="heading-1">Selected Work</p>
+              <p class="heading-2">Project Overview</p>
+              <p class="heading-3">Design Process</p>
             </div>
           </div>
 
@@ -138,35 +194,18 @@
             <p><code>.body-text</code></p>
 
             <p class="component-label">Sample Code</p>
-            <pre><code>&lt;p class="body-text"&gt;Design begins with understanding people and their needs.&lt;/p&gt;</code></pre>
+            <pre><code>&lt;p class="body-text"&gt;
+  I'm a student at Simon Fraser University's School of Interactive
+  Arts and Technology, with a particular interest in user experience,
+  interaction, and visual design.
+&lt;/p&gt;</code></pre>
 
             <p class="component-label">Rendered Element</p>
             <p class="body-text">
-              Design begins with understanding people and their needs. I enjoy
-              exploring how thoughtful interactions and visual details can make
-              digital experiences more intuitive, engaging, and enjoyable.
+              I'm a student at Simon Fraser University's School of Interactive
+              Arts and Technology, with a particular interest in user
+              experience, interaction, and visual design.
             </p>
-          </div>
-
-          <div class="component">
-            <h3>Lists</h3>
-
-            <p class="component-label">CSS Selector</p>
-            <p><code>.content-list</code></p>
-
-            <p class="component-label">Sample Code</p>
-            <pre><code>&lt;ul class="content-list"&gt;
-  &lt;li&gt;UX Design&lt;/li&gt;
-  &lt;li&gt;Interaction Design&lt;/li&gt;
-  &lt;li&gt;Visual Design&lt;/li&gt;
-&lt;/ul&gt;</code></pre>
-
-            <p class="component-label">Rendered Element</p>
-            <ul class="content-list">
-              <li>UX Design</li>
-              <li>Interaction Design</li>
-              <li>Visual Design</li>
-            </ul>
           </div>
 
           <div class="component">
@@ -194,18 +233,24 @@
             <p><code>.main-navigation</code></p>
 
             <p class="component-label">Sample Code</p>
-            <pre><code>&lt;nav class="main-navigation"&gt;
-  &lt;a class="site-name" href="#top"&gt;
-    lexi qiao
-    &lt;img src="../img/brand-symbol.svg" alt="" class="brand-symbol"&gt;
-  &lt;/a&gt;
+            <pre><code>&lt;div class="demo-area"&gt;
+  &lt;nav class="main-navigation" aria-label="Navigation example"&gt;
+    &lt;a class="site-name" href="#top"&gt;
+      lexi qiao
+      &lt;img
+        src="../img/brand-symbol.svg"
+        alt=""
+        class="brand-symbol"
+      /&gt;
+    &lt;/a&gt;
 
-  &lt;div class="main-nav-links"&gt;
-    &lt;a class="nav-link" href="#About"&gt;About&lt;/a&gt;
-    &lt;a class="nav-link" href="#Design"&gt;Design&lt;/a&gt;
-    &lt;a class="nav-link" href="#contact"&gt;Contact&lt;/a&gt;
-  &lt;/div&gt;
-&lt;/nav&gt;</code></pre>
+    &lt;div class="main-nav-links"&gt;
+      &lt;a class="nav-link" href="#ethos"&gt;About&lt;/a&gt;
+      &lt;a class="nav-link" href="#project-preview"&gt;Work&lt;/a&gt;
+      &lt;a class="nav-link" href="#contact-example"&gt;Contact&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/nav&gt;
+&lt;/div&gt;</code></pre>
 
             <p class="component-label">Rendered Element</p>
             <div class="demo-area">
@@ -221,36 +266,55 @@
 
                 <div class="main-nav-links">
                   <a class="nav-link" href="#ethos">About</a>
-                  <a class="nav-link" href="#project-preview">Design</a>
+                  <a class="nav-link" href="#project-preview">Work</a>
                   <a class="nav-link" href="#contact-example">Contact</a>
                 </div>
               </nav>
             </div>
           </div>
 
-          <div class="component" id="project-preview">
+          <div class="component home-work" id="project-preview">
             <h3>Project Preview</h3>
 
             <p class="component-label">CSS Selector</p>
             <p><code>.project-card</code></p>
 
             <p class="component-label">Sample Code</p>
-            <pre><code>&lt;a class="project-card" href="qqtea.html"&gt;
-  &lt;div class="project-image"&gt;Project Image&lt;/div&gt;
-
-  &lt;div class="project-description"&gt;
-    &lt;div&gt;
-      &lt;h4&gt;QQTea&lt;/h4&gt;
-      &lt;p&gt;UI/UX Design, Web Development, Illustration&lt;/p&gt;
+            <pre><code>&lt;div class="project-grid"&gt;
+  &lt;a class="project-card" href="project01-qqtea.html"&gt;
+    &lt;div class="project-image"&gt;
+      &lt;img src="../img/qqtea-preview.png" alt="QQTea homepage" /&gt;
     &lt;/div&gt;
-  &lt;/div&gt;
-&lt;/a&gt;</code></pre>
+
+    &lt;div class="project-description"&gt;
+      &lt;div&gt;
+        &lt;h4&gt;QQTea&lt;/h4&gt;
+        &lt;p&gt;UI/UX Design, Web Development, Illustration&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;span class="project-arrow" aria-hidden="true"&gt;&amp;nearr;&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+
+  &lt;a class="project-card" href="project02-sparkjam.html"&gt;
+    &lt;div class="project-image"&gt;
+      &lt;img src="../img/storymaker-preview.png" alt="Storymaker feature concept" /&gt;
+    &lt;/div&gt;
+
+    &lt;div class="project-description"&gt;
+      &lt;div&gt;
+        &lt;h4&gt;SparkJam × Duolingo&lt;/h4&gt;
+        &lt;p&gt;UX Design, Interaction Design, Prototyping&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;span class="project-arrow" aria-hidden="true"&gt;&amp;nearr;&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/a&gt;
+&lt;/div&gt;</code></pre>
 
             <p class="component-label">Rendered Elements</p>
             <div class="project-grid">
-              <a class="project-card" href="qqtea.html">
+              <a class="project-card" href="project01-qqtea.html">
                 <div class="project-image">
-                  <span>Project Image</span>
+                  <img src="../img/qqtea-preview.png" alt="QQTea homepage" />
                 </div>
 
                 <div class="project-description">
@@ -262,14 +326,17 @@
                 </div>
               </a>
 
-              <a class="project-card" href="sparkjam.html">
+              <a class="project-card" href="project02-sparkjam.html">
                 <div class="project-image">
-                  <span>Project Image</span>
+                  <img
+                    src="../img/storymaker-preview.png"
+                    alt="Storymaker feature concept"
+                  />
                 </div>
 
                 <div class="project-description">
                   <div>
-                    <h4>SparkJam</h4>
+                    <h4>SparkJam × Duolingo</h4>
                     <p>UX Design, Interaction Design, Prototyping</p>
                   </div>
                   <span class="project-arrow" aria-hidden="true">&nearr;</span>
@@ -288,32 +355,31 @@
             <pre><code>&lt;div class="contact-preview"&gt;
   &lt;p class="caption-text"&gt;GET IN TOUCH&lt;/p&gt;
   &lt;h3&gt;Let's connect&lt;span class="accent"&gt;.&lt;/span&gt;&lt;/h3&gt;
-
   &lt;p&gt;
-    Interested in opportunities involving UX,
-    interaction, and visual design.
+    Interested in opportunities involving UX, interaction, and
+    visual design.
   &lt;/p&gt;
 
   &lt;div class="contact-links"&gt;
     &lt;a class="in-text-link" href="mailto:yqa34@sfu.ca"&gt;
-      &lt;img src="../img/email.svg" alt=""&gt;
+      &lt;img src="../img/email.svg" alt="" /&gt;
       yqa34@sfu.ca
     &lt;/a&gt;
 
-    &lt;a class="in-text-link" href="https://www.linkedin.com/in/lexi-qiao/"&gt;
-      &lt;img src="../img/linkedin.svg" alt=""&gt;
+    &lt;a
+      class="in-text-link"
+      href="https://www.linkedin.com/in/lexi-qiao/"
+    &gt;
+      &lt;img src="../img/linkedin.svg" alt="" /&gt;
       LinkedIn
     &lt;/a&gt;
 
     &lt;a class="in-text-link" href="https://github.com/qiaolexii7"&gt;
-      &lt;img src="../img/github.svg" alt=""&gt;
+      &lt;img src="../img/github.svg" alt="" /&gt;
       GitHub
     &lt;/a&gt;
   &lt;/div&gt;
 &lt;/div&gt;</code></pre>
-
-            <p class="component-label">CSS Selector</p>
-            <p><code>.contact-preview</code></p>
 
             <p class="component-label">Rendered Element</p>
             <div class="contact-preview">
@@ -400,18 +466,11 @@
           <div class="component">
             <h3>Colour Palette</h3>
 
-            <p class="body-text">
-              White and navy establish the primary visual identity. Cobalt blue
-              introduces emphasis through links, interaction states, and
-              selected typographic details. Soft grey provides contrast for
-              secondary content.
-            </p>
-
             <div class="colour-grid">
               <div class="colour-item">
                 <div class="colour-swatch swatch-white"></div>
-                <h4>White</h4>
-                <p>#FFFFFF</p>
+                <h4>Warm White</h4>
+                <p>#FFFEFA</p>
                 <p>Primary background</p>
               </div>
 
@@ -425,7 +484,7 @@
               <div class="colour-item">
                 <div class="colour-swatch swatch-blue"></div>
                 <h4>Cobalt Blue</h4>
-                <p>#1E3FC2</p>
+                <p>#1F49EF</p>
                 <p>Interactive elements and accents</p>
               </div>
 
@@ -440,24 +499,15 @@
             <h4 class="example-heading">Colour Application</h4>
 
             <div class="application-example">
-              <div class="application-info">
-                <p class="caption-text">PRIMARY PALETTE</p>
-                <p>White / Navy / Cobalt</p>
-                <p class="component-note">
-                  Used for headings, text, interactive elements, and selective
-                  emphasis.
-                </p>
-              </div>
-
               <div class="application-preview">
-                <p class="caption-text">SELECTED WORK</p>
-                <h3>Designed with <span class="accent">intention.</span></h3>
+                <p class="caption-text accent">01 / SELECTED WORK</p>
+                <h3>QQTea<span class="accent">.</span></h3>
                 <p>
-                  A selection of projects exploring UX, interaction, and visual
-                  design.
+                  Bringing a playful bubble tea brand to life through visual design and
+                  an online ordering experience.
                 </p>
-                <a class="in-text-link" href="#project-preview">
-                  Explore selected work
+                <a class="in-text-link" href="project01-qqtea.html">
+                  View project &nearr;
                 </a>
               </div>
             </div>
@@ -465,12 +515,6 @@
 
           <div class="component">
             <h3>Typography</h3>
-
-            <p class="body-text">
-              Nourd is used for headings and prominent text, with its bold
-              weight providing emphasis where needed. Montserrat is used for
-              paragraphs, navigation, captions, and supporting information.
-            </p>
 
             <div class="type-row">
               <div class="type-info">
@@ -530,10 +574,14 @@
         <span>·</span>
         <a href="citations.html">Citations</a>
         <span>·</span>
-        <a href="https://github.com/" target="_blank" rel="noopener noreferrer"
+        <a
+          href="https://github.com/qiaolexii7"
+          target="_blank"
+          rel="noopener noreferrer"
           >GitHub</a
         >
       </div>
     </footer>
+    <script src="../js/main.js"></script>
   </body>
 </html>

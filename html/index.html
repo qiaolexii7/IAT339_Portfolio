@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Lexi Qiao</title>
     <link href="../css/main.css" rel="stylesheet" />
   </head>
@@ -24,40 +25,59 @@
     </header>
 
     <main class="home-main">
+      <!-- HERO -->
+      <section class="home-hero">
+        <h1>Hi, I'm <span class="accent">Lexi!</span></h1>
+        <div class="hero-stars">
+          <img class="star-large" src="../img/brand-symbol.svg" alt="" />
+          <img class="star-medium" src="../img/brand-symbol.svg" alt="" />
+          <img class="star-small" src="../img/brand-symbol.svg" alt="" />
+        </div>
+      </section>
+
       <!-- ABOUT -->
       <section class="home-about" id="about">
-        <h1>Hi, I'm <span class="accent">Lexi!</span></h1>
+        <p class="caption-text">01 / A LITTLE OF MYSELF</p>
+        <h2>About</h2>
 
-        <div class="home-bio">
-          <p>
-            I'm a student at Simon Fraser University's School of Interactive
-            Arts and Technology, with a particular interest in user expereince,
-            interaction, and visual design.
-          </p>
+        <div class="about-layout">
+          <div class="home-bio">
+            <p>
+              I'm a student at Simon Fraser University's School of Interactive
+              Arts and Technology, with a particular interest in user experience,
+              interaction, and visual design.
+            </p>
 
-          <p>
-            I'm interested in understanding why things are designed the way they
-            are, and how they could be improved. I'm curious, detail oriented,
-            and drawn to the process of turning complex ideas into thoughtful,
-            approachable experiences. My multidisciplinary background allows me
-            to consider both the technical and creative sides of design, while
-            constantly questioning and refining my decisions.
-          </p>
+            <p>
+              I'm interested in understanding why things are designed the way they
+              are, and how they could be improved. I'm curious, detail oriented,
+              and drawn to the process of turning complex ideas into thoughtful,
+              approachable experiences. My multidisciplinary background allows me
+              to consider both the technical and creative sides of design, while
+              constantly questioning and refining my decisions.
+            </p>
 
-          <p>
-            Outside of design, you'll probably find me hand crafting, playing
-            badminton, photographing, or picking up another creative hobby.
-          </p>
+            <p>
+              Outside of design, you'll probably find me
+              <button class="hobby" id="crafting">hand crafting</button>,
+              playing <button class="hobby" id="badminton">badminton</button>,
+              <button class="hobby" id="photography">photographing</button>,
+              or picking up another creative hobby.
+            </p>
+          </div>
+
+          <figure class="polaroid">
+            <img class="about-photo" src="../img/lexi.jpg" alt="Lexi Qiao" />
+            <figcaption class="photo-caption"></figcaption>
+          </figure>
         </div>
-
-        <a class="in-text-link" href="#work"> Explore my work &darr; </a>
       </section>
 
       <!-- WORK -->
       <section class="home-work" id="work">
         <div class="home-section-heading">
           <div>
-            <p class="caption-text">01 / A LITTLE OF WHAT I DO</p>
+            <p class="caption-text">02 / A LITTLE OF WHAT I DO</p>
             <h2>Selected Work</h2>
           </div>
         </div>
@@ -66,7 +86,7 @@
           <a class="project-card" href="project01-qqtea.html">
             <div class="project-image">
               <img
-                src="../img/qqtea-home.png"
+                src="../img/qqtea-preview.png"
                 alt="QQTea website homepage design"
               />
             </div>
@@ -83,7 +103,7 @@
           <a class="project-card" href="project02-sparkjam.html">
             <div class="project-image">
               <img
-                src="../img/storymaker-hero.png"
+                src="../img/storymaker-preview.png"
                 alt="Storymaker Duolingo feature concept"
               />
             </div>
@@ -101,7 +121,7 @@
 
       <!-- CONTACT -->
       <section class="home-contact" id="contact">
-        <p class="caption-text">02 / SAY HELLO</p>
+        <p class="caption-text">03 / SAY HELLO</p>
 
         <h2>Let's connect<span class="accent">.</span></h2>
 
@@ -156,5 +176,6 @@
         >
       </div>
     </footer>
+    <script src="../js/main.js"></script>
   </body>
 </html>
